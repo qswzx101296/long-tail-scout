@@ -1,0 +1,5 @@
+.env
+.scout-cache/
+__pycache__/
+*.pyc
+demo/work/
